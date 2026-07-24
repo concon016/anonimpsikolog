@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3f4f37"/>
+      <stop offset="100%" stop-color="#222b1c"/>
+    </linearGradient>
+    <linearGradient id="clay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e6a67f"/>
+      <stop offset="100%" stop-color="#c2704f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1060" cy="120" r="260" fill="#8aa27c" opacity="0.16"/>
+  <circle cx="80" cy="560" r="220" fill="#c2704f" opacity="0.14"/>
+
+  <path d="M170 210 C 130 170, 70 190, 70 240 C 70 292, 130 322, 170 352 C 210 322, 270 292, 270 240 C 270 190, 210 170, 170 210 Z"
+        fill="none" stroke="#f6f1e6" stroke-width="7" opacity="0.9"/>
+
+  <text x="150" y="440" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#f6f1e6">Anonim</text>
+  <text x="150" y="518" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#e6a67f" font-style="italic">Psikolog</text>
+  <text x="150" y="568" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="24" fill="#c7d0bc" letter-spacing="2">BİREYSEL · ÇİFT · AİLE TERAPİSİ</text>
+</svg>
